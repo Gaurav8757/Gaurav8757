@@ -12,4 +12,123 @@ ASL Solution Tech Private Limited
 ![](https://nirzak-streak-stats.vercel.app/?user=Gaurav8757&theme=dark&hide_border=false)<br/>
 ![](https://github-readme-stats.vercel.app/api/top-langs/?username=Gaurav8757&theme=dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+## 📃 Resume 
+# Gaurav Kumar
+
+**Full Stack Developer (MERN / React / Node / Next.js)** Location: Kolkata, India · Email: [mr.gauravkumar8757@gmail.com](mailto\:mr.gauravkumar8757@gmail.com) · Phone: +91 8757491749 · GitHub: [https://gist.github.com/Gaurav8757](https://gist.github.com/Gaurav8757) · LinkedIn: [https://www.linkedin.com/in/gaurav-kumar-b67679226/](https://www.linkedin.com/in/gaurav-kumar-b67679226/)
+
+---
+
+## **Professional Summary**
+
+Full Stack Developer with hands-on experience in building scalable, production-grade web applications using **React.js, Node.js, Express.js, MongoDB, PostgreSQL, Next.js 15**, and modern API architectures. Strong foundation in backend logic, clean architecture, caching, authentication (JWT/Refresh Token), and cloud-ready deployments. Experienced in building large enterprise products including **Insurance Management Systems** handling **50M+ policies** with automation, modules, workflows, and optimized performance.
+
+---
+
+## **Core Skills**
+
+- **Frontend:** HTML5, CSS3, JavaScript, React.js, Next.js, Vue.js (Basics), React Native
+- **Backend:** Node.js, Express.js, REST APIs, Authentication, Authorization
+- **Databases:** MongoDB (Aggregation Pipeline), PostgreSQL, MySQL
+- **System Design:** Caching (Redis), Rate Limiting, Pagination, Microservices basics
+- **DevOps:** Docker (Basics), PM2, NGINX, CI/CD (GitHub Actions > only MERN projects)
+- **Tools:** Git, Postman, VS Code, Antigravity, Google console
+- **Other:**  Problem Solving, Clean Code
+
+---
+
+## **Professional Experience**
+
+### **Frontend Developer – ASL Solution Tech Private Limited**
+
+**Duration:** May 2025 – Present
+
+#### **Fintech & Web Application Development (ASL Wallet & Others)**
+
+- Developing modern, animated, and responsive UIs using **React, Next.js, TailwindCSS, Framer Motion**.
+- Built **ASL Wallet Login & OTP Authentication UI** with smooth transitions and reusable design system.
+- Implementing **parallel routes, modals, server actions** in Next.js 15.
+- Working with REST APIs, validation, reusable component architecture.
+- Collaborating closely with backend & UI/UX teams for feature delivery.
+
+---
+
+### **Software Engineer – Infoera Software Services Private Limited**
+
+**Duration:** Aug 2023 – April 2025
+
+#### **Insurance Management System – MERN Stack (Large-Scale Enterprise Product)**
+
+Developed and maintained a full Insurance Management Ecosystem handling **50M+ policy records** with automated premium calculations and multi-role workflows.
+
+**Key Contributions:**
+
+- Engineered a scalable Insurance Management System capable of handling **50M+ policies** with optimized backend flows.
+- Built end-to-end modules including:
+  - **HR Module:** Employee onboarding, access control, permission workflows.
+  - **Branch Module:** Branch hierarchy, mapping, approval flows.
+  - **Admin Module:** Role management, master configurations, dashboards.
+  - **Advisor Module:** Policy booking, commission structures, renewals.
+  - **Employee Module:** Task management, policy operations, client support.
+  - **Finance Module:** Commission tracking, reconciliation, settlement tracking.
+- Created policy lifecycle engine: proposal → verification → issuance → renewal.
+- Implemented automated premium & GST calculations with insurer-specific rules.
+- Built reusable UI components, responsive layouts, and high-performance MIS tables.
+- Integrated MongoDB aggregation pipelines for complex financial and MIS reports.
+- Improved application performance through caching, indexing, async workflows.
+- Implemented secure authentication (JWT), protected routes, role-based access.
+- Deployed production builds with PM2 + NGINX and CI/CD flows on VPS.
+
+---
+
+## **Projects**
+
+### **1. Swiggy-like MERN Full Stack App**
+
+- Real-time product listing, cart, checkout, and order tracking.
+- Built admin panel for vendor & product management.
+- Token-based login, caching, filtering, and pagination.
+- Current Address with delivery radius within 10km mark on map, else not allowed for order.
+
+### **2. ASL Wallet – Fintech Login UI**
+
+- Animated OTP login using React, TailwindCSS, Framer Motion.
+- Fully responsive with modern micro-interactions.
+
+* Product management, vendor onboarding, global state management.
+* Server actions, parallel routes, optimized API structure.
+
+---
+
+## **Education**
+
+Bachelor's Degree in Computer Science, Sandip University 2023\*
+
+CGPA: 7.89 / 10\*
+
+---
+
+## **Strengths**
+
+- Strong problem-solving mindset
+- Consistent learning attitude (DSA + System Design)
+- Good communication (improving English fluency)
+- High ownership & delivery mindset
+
+---
+
+## **Additional Knowledge**
+
+- Insurance domain understanding (TATA AIG exposure) or basic in fintech
+- HRMS, finance workflows, approval systems
+- Real-world API building experience
+
+---
+
+## **Declaration**
+
+I hereby declare all details mentioned above are true to the best of my knowledge.
+
+---
+
+*References available upon request.*
