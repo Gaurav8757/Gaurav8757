@@ -1,7 +1,7 @@
 
 # Gaurav Kumar
 
-### Full Stack Developer | MERN Stack | Backend Engineering
+### Full Stack Developer | MERN Stack | Backend Engineering | FinTech
 
 Kolkata, India · [LinkedIn](https://linkedin.com/in/gaurav-kumar-b67679226/) · [GitHub](https://github.com/Gaurav8757) · [Email](mailto:mr.gauravkumar8757@gmail.com)
 
@@ -9,11 +9,17 @@ Kolkata, India · [LinkedIn](https://linkedin.com/in/gaurav-kumar-b67679226/) ·
 
 ## About Me
 
-I am a Full Stack Developer with 3+ years of experience building and maintaining production web applications, FinTech platforms, and ERP systems. I work across frontend, backend, database design, third-party integrations, and server deployment.
+Full Stack Developer with 3+ years of experience building production web applications, FinTech platforms, and ERP systems.
 
-My primary stack includes Node.js, Express.js, React.js, Next.js, TypeScript, MongoDB, PostgreSQL, and Redis. I have worked on multi-tenant white-label applications, wallet and ledger workflows, payment service integrations, authentication, role-based access control, and production deployments.
+I work across frontend, backend, database design, third-party integrations, application security, Linux infrastructure, and production deployment.
 
-Currently, I work at **ASL Solutions Tech Private Limited** as a **Full Stack Developer**.
+My core technologies include Node.js, Express.js, React.js, Next.js, TypeScript, MongoDB, PostgreSQL, Redis, and Prisma.
+
+My experience includes multi-tenant white-label platforms, wallet and ledger workflows, financial service integrations, asynchronous processing, cryptographic payload security, and server administration.
+
+Currently working at **ASL Solutions Tech Private Limited** as a **Full Stack Developer**.
+
+---
 
 ## Connect With Me
 
@@ -21,70 +27,145 @@ Currently, I work at **ASL Solutions Tech Private Limited** as a **Full Stack De
 [![GitHub](https://img.shields.io/badge/GitHub-Gaurav8757-black?logo=github)](https://github.com/Gaurav8757)
 [![Email](https://img.shields.io/badge/Email-Contact-red?logo=gmail)](mailto:mr.gauravkumar8757@gmail.com)
 
-## Tech Stack
+---
 
-### Frontend
+## Technical Skills
+
+### Frontend Development
+
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
 ![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
 ![Zustand](https://img.shields.io/badge/Zustand-443E38?style=for-the-badge)
 
-### Backend
+### Backend Development
+
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![Express.js](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white)
+![Express.js](https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white)
 ![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=for-the-badge&logo=nestjs&logoColor=white)
-![REST API](https://img.shields.io/badge/REST_APIs-005571?style=for-the-badge)
+![REST APIs](https://img.shields.io/badge/REST_APIs-005571?style=for-the-badge)
+![Socket.IO](https://img.shields.io/badge/Socket.IO-010101?style=for-the-badge&logo=socket.io&logoColor=white)
 
 ### Databases & Caching
+
 ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
 ![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
 ![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=for-the-badge&logo=prisma&logoColor=white)
 
-### DevOps & Infrastructure
+### Background Processing & Real-Time Systems
+
+![BullMQ](https://img.shields.io/badge/BullMQ-E34F26?style=for-the-badge)
+
+- Redis-backed queues and asynchronous background jobs.
+- Worker processes and queue-based task execution.
+- Job retries, delayed jobs, and failure handling.
+- Background notifications and transaction-related processing.
+- Real-time updates using Socket.IO and Redis Adapter.
+
+### Security & Cryptography
+
+![JOSE](https://img.shields.io/badge/JOSE-JWT%20%7C%20JWE-333333?style=for-the-badge)
+![AES](https://img.shields.io/badge/AES--256--GCM-Encryption-0066CC?style=for-the-badge)
+
+- JWT signing and verification using the `jose` library.
+- Public/private key cryptography for secure key-based communication.
+- Asymmetric encryption, digital signatures, and key exchange concepts.
+- AES-256-GCM authenticated payload encryption.
+- Secure API payload handling and encryption/decryption workflows.
+- Authentication, authorization, and Role-Based Access Control (RBAC).
+- OTP verification and secure transaction workflows.
+- Request validation and centralized error handling.
+- Secure handling of API credentials, tokens, private keys, and environment variables.
+
+### Server & DevOps Infrastructure
+
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![Nginx](https://img.shields.io/badge/NGINX-009639?style=for-the-badge&logo=nginx&logoColor=white)
+![NGINX](https://img.shields.io/badge/NGINX-009639?style=for-the-badge&logo=nginx&logoColor=white)
+![Caddy](https://img.shields.io/badge/Caddy-1F88C0?style=for-the-badge)
 ![PM2](https://img.shields.io/badge/PM2-2B037A?style=for-the-badge)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![Caddy](https://img.shields.io/badge/Caddy-1F88C0?style=for-the-badge)
 
-## FinTech Domain Experience
+- Linux VPS administration and production deployment.
+- NGINX reverse proxy and web server configuration.
+- Caddy web server configuration and automatic HTTPS/SSL.
+- DNS A records, CNAME records, subdomains, and custom-domain routing.
+- Multi-tenant domain configuration.
+- PM2 process management and cluster mode.
+- SSL certificates and HTTPS configuration.
+- Zoho Mail domain setup and email DNS configuration.
+- SPF, DKIM, and DMARC email authentication records.
+- Application logs, process monitoring, and production troubleshooting.
+
+---
+
+## FinTech Domain & Engineering Experience
+
+### Financial Application Development
 
 - AEPS, DMT, IMPS, NEFT, and payout service integrations.
-- Multi-wallet and ledger workflows, including debit-credit transactions and balance management.
-- Multi-tenant and white-label application architecture.
-- Franchise hierarchy and role-based access control.
-- OTP verification, JWT authentication, and secure API handling.
-- Provider routing and failover workflows.
-- Transaction processing, audit logs, and asynchronous background jobs.
+- Multi-wallet and ledger architecture.
+- Debit-credit transactions and balance management.
+- Transaction lifecycle and provider integrations.
+- Franchise hierarchy: Admin, Super Distributor, Distributor, and Retailer.
+- Provider selection, routing, and failover workflows.
+- Transaction reporting and audit logs.
+
+### Application Security
+
+- AES-256-GCM authenticated encryption for sensitive payloads.
+- Public/private key cryptography for secure communication with integrated services.
+- Secure key-based payload exchange and encryption workflows.
+- JWT authentication and verification using JOSE standards.
+- Authentication, authorization, and role-based permissions.
+- OTP-based verification and secure session handling.
+- Request validation and centralized exception handling.
+- Secure management of API credentials and cryptographic keys.
+
+### Asynchronous Processing
+
+- BullMQ and Redis-based background job architecture.
+- Queue-based processing for time-consuming tasks.
+- Background email and transaction receipt processing.
+- Worker-based task execution.
+- Retry and failure-handling workflows.
+- Delayed and scheduled jobs.
+
+---
 
 ## Professional Experience
 
 ### ASL Solutions Tech Private Limited
+
 **Full Stack Developer** · May 2025 – Present
 
-Working across the complete application lifecycle, including frontend, backend, database integration, third-party services, and server deployment.
+Working across the complete application lifecycle, including frontend, backend, database integration, third-party services, application security, server infrastructure, and deployment.
 
-- Develop and maintain **Payzones.net** and **ASL Wallets**, including their admin and merchant applications.
-- Build multi-tenant, white-label applications with tenant resolution based on request hostnames and domain configuration.
+- Develop and maintain **Payzones.net** and **ASL Wallets**, including admin and merchant applications.
+- Build multi-tenant white-label applications with hostname-based tenant resolution and custom-domain configuration.
 - Implement franchise workflows covering Admin, Super Distributor, Distributor, and Retailer roles.
 - Develop wallet and ledger operations using PostgreSQL, Prisma, and database transactions.
-- Integrate AEPS, DMT, and payout services, including provider selection and transaction workflows.
-- Work with Redis for caching, OTP-related workflows, and supporting application services.
-- Use BullMQ for asynchronous background processing and Socket.IO for real-time application updates.
-- Configure and maintain Linux servers, PM2 processes, NGINX reverse proxy, Caddy, SSL, and custom-domain routing.
+- Integrate AEPS, DMT, and payout services with provider selection and transaction workflows.
+- Implement AES-256-GCM payload encryption and public/private key cryptographic workflows for integrated services.
+- Work with JWT/JOSE authentication, OTP verification, and role-based access control.
+- Develop asynchronous background processing using BullMQ and Redis.
+- Implement real-time updates using Socket.IO and Redis Adapter.
+- Configure Linux VPS environments, PM2 processes, NGINX reverse proxy, Caddy, SSL, and custom-domain routing.
+- Manage DNS records and domain configuration for application hosting.
+- Configure Zoho Mail and domain email authentication records.
 - Contribute to **aslerp.in**, a custom ERP application.
 
 **Applications:** [Payzones](https://payzones.net) · [ASL Wallets](https://aslwallets.co.in) · [ASL ERP](https://aslerp.in)
 
 ### Infoera Software Services Private Limited
+
 **Software Engineer** · August 2023 – April 2025
 
 Worked on **Eleedom IMF**, an insurance management ERP application.
 
-- Developed and maintained application features and REST APIs for administration, operations, POSP, HR, and finance workflows.
+- Developed and maintained REST APIs and application features for administration, operations, POSP, HR, and finance workflows.
 - Worked on insurance policy management, commission calculations, advisor payout slabs, ledger workflows, and Excel reporting.
 - Implemented authentication and role-based access control across 60+ REST API endpoints.
 - Used MongoDB aggregation pipelines and indexes to improve data retrieval performance.
@@ -93,36 +174,47 @@ Worked on **Eleedom IMF**, an insurance management ERP application.
 
 **Project:** [Eleedom IMF](https://eleedomimf.com)
 
+---
+
 ## Featured Projects
 
 ### Payzones
+
 A FinTech platform with admin and merchant-facing applications.
 
 - White-label merchant experience and dynamic branding.
-- Transaction dashboards, balance widgets, and data tables.
-- Transaction reporting and export workflows.
+- Transaction dashboards and balance widgets.
+- Transaction data tables and reporting workflows.
+- Secure application and API integrations.
 
 [Visit Payzones](https://payzones.net)
 
 ### ASL Wallets
+
 A multi-tenant merchant platform supporting wallet and financial service workflows.
 
+- Multi-tenant architecture and custom-domain routing.
 - Wallet and ledger operations.
 - Background processing with BullMQ and Redis.
 - Real-time updates using Socket.IO.
-- Custom-domain and tenant configuration.
+- Secure API and cryptographic payload workflows.
+- Production deployment and server configuration.
 
 [Visit ASL Wallets](https://aslwallets.co.in)
 
 ### ASL ERP
+
 A custom ERP application developed for business workflows.
 
 [Visit ASL ERP](https://aslerp.in)
 
 ### Eleedom IMF
+
 An insurance management ERP with administration, operations, POSP, HR, and finance workflows.
 
 [Visit Eleedom IMF](https://eleedomimf.com)
+
+---
 
 ## GitHub Statistics
 
@@ -132,12 +224,15 @@ An insurance management ERP with administration, operations, POSP, HR, and finan
 
 ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Gaurav8757&theme=dark&hide_border=true&include_all_commits=true&count_private=true&layout=compact)
 
+---
+
 ## Currently Learning
 
 - Advanced backend engineering and system design.
-- Scalable API development and database performance.
-- Reliable transaction processing and concurrency handling.
-- Deeper TypeScript and NestJS concepts.
+- Scalable API architecture and database performance.
+- Distributed systems and transaction concurrency.
+- Advanced TypeScript and NestJS.
+- Application security and production reliability.
 
 ## Education
 
@@ -151,4 +246,12 @@ Coding Ninjas
 
 ## Engineering Focus
 
-I enjoy building practical software that solves business problems. My focus is on maintainable code, reliable APIs, secure transaction workflows, database performance, and stable production deployments.
+I enjoy building practical software that solves real business problems. My focus is on:
+
+- Full-stack application development.
+- Secure FinTech transaction processing.
+- Backend architecture and API integrations.
+- Asynchronous processing and background workers.
+- Database design and performance optimization.
+- Linux server administration and production deployment.
+- Web server, DNS, SSL, and email infrastructure.
