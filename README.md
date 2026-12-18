@@ -226,6 +226,44 @@ An insurance management ERP with administration, operations, POSP, HR, and finan
 
 ---
 
+
+## 🚀 Career Vision & Engineering Goals
+
+I am continuously growing from Full Stack Development toward broader software engineering and technical leadership responsibilities.
+
+My long-term goal is to build expertise in system architecture, scalable application design, infrastructure engineering, and technical decision-making.
+
+### 🎯 Future Career Direction
+
+- **Technical Lead:** Lead development teams, review code, define engineering standards, mentor developers, and deliver reliable solutions.
+- **Solutions Architect:** Design scalable, secure, modular, and maintainable software architectures based on business requirements.
+- **Engineering Manager:** Improve development workflows, coordinate teams, manage technical delivery, and align engineering with business goals.
+- **Infrastructure & Platform Architect:** Design and manage production infrastructure, deployment strategies, networking, domains, SSL, monitoring, and server environments.
+- **System Design Engineer:** Build high-performance systems with database optimization, caching, asynchronous processing, security, and fault tolerance.
+
+### 🏗️ Architecture & Infrastructure Interests
+
+- Modular and scalable application architecture.
+- Multi-tenant and white-label SaaS platform development.
+- Reusable frontend components and backend services.
+- Custom-branded landing pages and client-specific web experiences.
+- Dynamic domain mapping, custom subdomains, and tenant-based routing.
+- Independent Admin, Merchant, and Client applications.
+- API gateway, authentication, authorization, and permission architecture.
+- Database architecture, transactions, indexing, and query optimization.
+- Redis caching, BullMQ workers, background jobs, and event-driven workflows.
+- Linux server administration, NGINX, Caddy, PM2, DNS, SSL, and production deployments.
+- Infrastructure automation, monitoring, logging, backups, and CI/CD.
+
+### 💡 Engineering Philosophy
+
+I believe in building software that is not only functional but also secure, modular, reusable, scalable, and easy to maintain.
+
+My focus is to understand the complete product lifecycle — from business requirements and system design to development, deployment, infrastructure management, and continuous improvement.
+
+**My long-term vision:** Grow into a technical leadership and architecture role where I can design systems, guide engineering teams, make architectural decisions, and take ownership of complete technology solutions.
+
+
 ## Currently Learning
 
 - Advanced backend engineering and system design.
